@@ -9,3 +9,4 @@ TODO:
     * extra ship 15%
     * extra points 45%
 * race mode
+* fix streak counting
