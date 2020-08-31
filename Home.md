@@ -6,7 +6,9 @@ TODO:
 * crash on change mode
 * lag on 1st PU?
 * invincibility PU
-* race mode - probably won't do this for a while
+* keep last entered name in high scores
+
+race mode - probably won't do this for a while
 
 * power ups
     * gun power 35% start 500, inc x1.115, mine life 550,2000,1330,1
