@@ -11,6 +11,7 @@ TODO:
 * make laser material unique
 * rc mode can't PU
 * rebalance mine points?
+* score on nuke?
 
 race mode - probably won't do this for a while
 
