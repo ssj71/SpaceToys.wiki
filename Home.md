@@ -7,6 +7,10 @@ TODO:
 * lag on 1st PU?
 * invincibility PU
 * keep last entered name in high scores
+* splash image
+* make laser material unique
+* rc mode can't PU
+* rebalance mine points?
 
 race mode - probably won't do this for a while
 
