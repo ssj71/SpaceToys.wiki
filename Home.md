@@ -3,17 +3,8 @@ Welcome to the SpaceToys wiki!
 Sorry folks, nothin to see here. It's just my scratchpad.
 
 TODO:
-* crash on change mode
-* lag on 1st PU?
 * invincibility PU
-* keep last entered name in high scores
-* splash image
-* make laser material unique
-* rc mode can't PU
-* rebalance mine points?
-* score on nuke?
-
-race mode - probably won't do this for a while
+* race mode - probably won't do this for a while
 
 * power ups
     * gun power 35% start 500, inc x1.115, mine life 550,2000,1330,1
