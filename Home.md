@@ -6,7 +6,9 @@ TODO:
 * invincibility PU
 * race mode - probably won't do this for a while
 
-* power ups
+
+
+power ups
     * gun power 35% start 500, inc x1.115, mine life 550,2000,1330,1
     * extra ship 10%
     * extra 5k points 55%
