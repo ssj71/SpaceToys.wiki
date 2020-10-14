@@ -3,6 +3,8 @@ Welcome to the SpaceToys wiki!
 Sorry folks, nothin to see here. It's just my scratchpad.
 
 TODO:
+* dual wield walls maybe stop both
+* tut doesn't show after switch modes
 * invincibility PU
 * race mode - probably won't do this for a while
 
